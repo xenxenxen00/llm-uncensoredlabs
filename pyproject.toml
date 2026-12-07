@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "llm-uncensoredlabs"
+version = "0.1.0"
+description = "LLM plugin for UncensoredLabs — no-KYC prepaid OpenAI-compatible abliterated and frontier models"
+readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
+requires-python = ">=3.9"
+authors = [
+    {name = "UncensoredLabs"},
+]
+keywords = ["llm", "llm-io", "uncensoredlabs", "openai", "abliterated", "ai"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.9",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+    "llm>=0.23",
+    "httpx>=0.24",
+    "click>=8.0",
+]
+
+[project.urls]
+Homepage = "https://uncensoredlabs.dev"
+Repository = "https://github.com/xenxenxen00/llm-uncensoredlabs"
+Issues = "https://github.com/xenxenxen00/llm-uncensoredlabs/issues"
+Changelog = "https://github.com/xenxenxen00/llm-uncensoredlabs/releases"
+
+[project.entry-points.llm]
+uncensoredlabs = "llm_uncensoredlabs"
+
+[project.optional-dependencies]
+test = ["pytest>=8.0"]
+
+[tool.setuptools]
+py-modules = ["llm_uncensoredlabs"]
